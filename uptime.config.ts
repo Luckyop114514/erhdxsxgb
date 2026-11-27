@@ -61,7 +61,7 @@ const maintenances: MaintenanceConfig[] = [
     start: '2026-10-31T00:00:00+08:00',
     // [Optional] end time of the maintenance, in UNIX timestamp or ISO 8601 format
     // if not specified, the maintenance will be considered as on-going
-    // end: '2026-10-31T12:00:00+08:00',
+    end: '2026-10-31T12:00:00+08:00',
     // [Optional] color of the maintenance alert at status page, default to "yellow"
     color: 'red',
   },
