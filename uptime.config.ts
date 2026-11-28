@@ -20,7 +20,7 @@ const workerConfig: WorkerConfig = {
       method: 'TCP_PING',
       target: 'wan.yfmc.xyz:25565',
       tooltip: 'Minecraft 服务器 wan.yfmc.xyz',
-      timeout: 5000,
+      timeout: 10000,
     },
     {
       id: 'mc_play',
@@ -28,7 +28,7 @@ const workerConfig: WorkerConfig = {
       method: 'TCP_PING',
       target: 'play.yfmc.xyz:25565',
       tooltip: 'Minecraft 服务器 play.yfmc.xyz',
-      timeout: 5000,
+      timeout: 10000,
     },
     {
       id: 'mc_p',
@@ -36,7 +36,7 @@ const workerConfig: WorkerConfig = {
       method: 'TCP_PING',
       target: 'p.yfmc.xyz:25565',
       tooltip: 'Minecraft 服务器 p.yfmc.xyz',
-      timeout: 5000,
+      timeout: 10000,
     },
   ],
   // [Optional] Notification settings
@@ -48,24 +48,6 @@ const workerConfig: WorkerConfig = {
     gracePeriod: 5,
   },
 }
-
-const maintenances: MaintenanceConfig[] = [
-  {
-    // [Optional] Monitor IDs to be affected by this maintenance
-    monitors: ['mc_wan', 'mc_play', 'mc_p'],
-    // [Optional] default to "Scheduled Maintenance" if not specified
-    title: '服务器意外关机',
-    // Description of the maintenance, will be shown at status page
-    body: '服务器因未知原因关机，我们正在排查并尽快恢复服务。',
-    // Start time of the maintenance, in UNIX timestamp or ISO 8601 format
-    start: '2026-10-31T00:00:00+08:00',
-    // [Optional] end time of the maintenance, in UNIX timestamp or ISO 8601 format
-    // if not specified, the maintenance will be considered as on-going
-    end: '2026-10-31T12:00:00+08:00',
-    // [Optional] color of the maintenance alert at status page, default to "yellow"
-    color: 'red',
-  },
-]
 
 // Don't edit this line
 export { maintenances, pageConfig, workerConfig }
